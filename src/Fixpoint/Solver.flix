@@ -726,7 +726,7 @@ pub mod Fixpoint.Solver {
     ///
     /// Returns the given database `db` as a Datalog value.
     ///
-    def toModel(db: Database[r]): Datalog \ r =
+    def toModel(db: Database[r]): Datalog \ Read[r] =
         MutMap.toMap(db) |>
         Map.map(MutMap.toMap) |>
         Model
